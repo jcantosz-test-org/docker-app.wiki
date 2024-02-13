@@ -1,1 +1,1 @@
-There is more cool stuff if you click some links
+This is a footer. Read it and be amazed
