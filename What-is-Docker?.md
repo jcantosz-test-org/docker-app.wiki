@@ -1,0 +1,1 @@
+More than just cute whale that sells software, Docker is a build-once-run-anywhere thing-u-ma-jig
